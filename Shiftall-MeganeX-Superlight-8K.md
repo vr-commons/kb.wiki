@@ -1,5 +1,8 @@
 Shiftall [MeganeX Superlight 8K](https://en.shiftall.net/products/meganex8k) is a VR headset for SteamVR.
 
+- [Product Manual](https://shiftall.notion.site/meganex8k-manual-en)
+- [Discord](https://discord.com/channels/1093765691582185482/)
+
 ## 3D Printed Mods
 
 [Discord discussion thread](https://discord.com/channels/1093765691582185482/1360735430294896753/1360741020609937470), many models are in pinned messages.
