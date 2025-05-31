@@ -49,6 +49,11 @@ Adapts the [VIVE Deluxe Audio Strap](https://www.vive.com/us/accessory/vive-delu
 - Originals (SR-F_Winger_[73]_David)
   https://discord.com/channels/1093765691582185482/1360735430294896753/1374493836503421038
 
+### Light blocker
+
+- Original (danieltellols)
+  https://makerworld.com/en/models/1472861-meganex-8k-light-blocker-mod 
+
 ### Modular Facial Interface
 
 Directly attaches the stock headstrap or the [VIVE Deluxe Audio Strap](https://www.vive.com/us/accessory/vive-deluxe-audio-strap/) to the MeganeX.
